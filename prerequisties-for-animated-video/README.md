@@ -1,7 +1,7 @@
 # Prerequisites and workflow for the forest animated video
 
 This guide describes a primarily open-source, local workflow for turning the
-[forest-image story and assets](../forest-image/) into a continuous-looking
+[forest-image story and assets](../forest-image-10-year/) into a continuous-looking
 animated film. It uses the existing images and animations as references; it
 does not assume that they are already separated into editable layers or that
 the VM has any particular tool installed.
