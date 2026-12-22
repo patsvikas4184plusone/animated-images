@@ -1,13 +1,0 @@
-Input #0, rawvideo, from 'pipe:0':
-  Duration: N/A, start: 0.000000, bitrate: 35481 kb/s
-  Stream #0:0: Video: rawvideo (RGBA / 0x41424752), rgba, 210x220, 35481 kb/s, 24 tbr, 24 tbn
-Stream mapping:
-  Stream #0:0 -> #0:0 (rawvideo (native) -> qtrle (native))
-Output #0, mov, to '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/breeze-1.mov':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0: Video: qtrle (rle  / 0x20656C72), argb(pc, gbr/unknown/unknown, progressive), 210x220, q=2-31, 200 kb/s, 24 fps, 12288 tbn
-    Metadata:
-      encoder         : Lavc60.31.102 qtrle
-frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    frame=   99 fps=0.0 q=-0.0 size=   12032kB time=00:00:04.12 bitrate=23894.9kbits/s speed=8.21x    frame=  198 fps=197 q=-0.0 size=   24320kB time=00:00:08.25 bitrate=24149.1kbits/s speed=8.21x    frame=  297 fps=197 q=-0.0 size=   36352kB time=00:00:12.37 bitrate=24064.3kbits/s speed=8.21x    frame=  396 fps=197 q=-0.0 size=   48384kB time=00:00:16.50 bitrate=24021.9kbits/s speed= 8.2x    frame=  494 fps=197 q=-0.0 size=   60416kB time=00:00:20.58 bitrate=24045.1kbits/s speed=8.19x    frame=  593 fps=197 q=-0.0 size=   72704kB time=00:00:24.70 bitrate=24104.9kbits/s speed= 8.2x    frame=  692 fps=197 q=-0.0 size=   84736kB time=00:00:28.83 bitrate=24074.8kbits/s speed= 8.2x    frame=  791 fps=197 q=-0.0 size=   96768kB time=00:00:32.95 bitrate=24052.3kbits/s speed= 8.2x    frame=  890 fps=197 q=-0.0 size=  109056kB time=00:00:37.08 bitrate=24091.3kbits/s speed= 8.2x    frame=  989 fps=197 q=-0.0 size=  121088kB time=00:00:41.20 bitrate=24071.7kbits/s speed= 8.2x    frame= 1088 fps=197 q=-0.0 size=  133376kB time=00:00:45.33 bitrate=24101.8kbits/s speed= 8.2x    frame= 1187 fps=197 q=-0.0 size=  145664kB time=00:00:49.45 bitrate=24127.0kbits/s speed=8.21x    frame= 1286 fps=197 q=-0.0 size=  157696kB time=00:00:53.58 bitrate=24109.1kbits/s speed=8.21x    frame= 1383 fps=197 q=-0.0 size=  169728kB time=00:00:57.62 bitrate=24128.6kbits/s speed= 8.2x    frame= 1479 fps=196 q=-0.0 size=  181248kB time=00:01:01.62 bitrate=24093.9kbits/s speed=8.18x    frame= 1577 fps=196 q=-0.0 size=  193280kB time=00:01:05.70 bitrate=24096.6kbits/s speed=8.18x    [out#0/mov @ 0x558d46095e80] video:202229kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.004393%
-frame= 1647 fps=196 q=-0.0 Lsize=  202238kB time=00:01:08.58 bitrate=24156.5kbits/s speed=8.17x    

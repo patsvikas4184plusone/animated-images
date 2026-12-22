@@ -1,272 +1,0 @@
-[Parsed_subtitles_47 @ 0x5e85834ba780] libass API version: 0x1701000
-[Parsed_subtitles_47 @ 0x5e85834ba780] libass source: tarball: 0.17.1
-[Parsed_subtitles_47 @ 0x5e85834ba780] Shaper: FriBidi 1.0.13 (SIMPLE) HarfBuzz-ng 8.3.0 (COMPLEX)
-[Parsed_subtitles_47 @ 0x5e85834ba780] Loading font file '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/fonts/LICENSE'
-[Parsed_subtitles_47 @ 0x5e85834ba780] Loading font file '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/fonts/DejaVuSans.ttf'
-[Parsed_subtitles_47 @ 0x5e85834ba780] Loading font file '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/fonts/DejaVuSans-Bold.ttf'
-[Parsed_subtitles_47 @ 0x5e85834ba780] Error opening memory font 'LICENSE'
-[Parsed_subtitles_47 @ 0x5e85834ba780] Using font provider fontconfig
-Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/opening.mp4':
-  Metadata:
-    major_brand     : isom
-    minor_version   : 512
-    compatible_brands: isomiso2avc1mp41
-    encoder         : Lavf60.16.100
-  Duration: 00:00:19.00, start: 0.000000, bitrate: 1839 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 1641 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-      encoder         : Lavc60.31.102 libx264
-  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
-    Metadata:
-      handler_name    : SoundHandler
-      vendor_id       : [0][0][0][0]
-Input #1, png_pipe, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/images/approved-final-frame.png':
-  Duration: N/A, bitrate: N/A
-  Stream #1:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1920x1080, 24 fps, 24 tbr, 24 tbn
-Input #2, png_pipe, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/images/scene-0.png':
-  Duration: N/A, bitrate: N/A
-  Stream #2:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1920x1080, 24 fps, 24 tbr, 24 tbn
-Input #3, png_pipe, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/images/scene-1.png':
-  Duration: N/A, bitrate: N/A
-  Stream #3:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1920x1080, 24 fps, 24 tbr, 24 tbn
-Input #4, png_pipe, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/images/scene-2.png':
-  Duration: N/A, bitrate: N/A
-  Stream #4:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1920x1080, 24 fps, 24 tbr, 24 tbn
-Input #5, png_pipe, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/images/scene-3.png':
-  Duration: N/A, bitrate: N/A
-  Stream #5:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1920x1080, 24 fps, 24 tbr, 24 tbn
-Input #6, png_pipe, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/images/scene-4.png':
-  Duration: N/A, bitrate: N/A
-  Stream #6:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1920x1080, 24 fps, 24 tbr, 24 tbn
-Input #7, png_pipe, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/images/scene-5.png':
-  Duration: N/A, bitrate: N/A
-  Stream #7:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1920x1080, 24 fps, 24 tbr, 24 tbn
-Input #8, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/scene-0.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:00:23.88, start: 0.000000, bitrate: 1717 kb/s
-  Stream #8:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 180x110, 1715 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #9, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/scene-1.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:00:07.25, start: 0.000000, bitrate: 2800 kb/s
-  Stream #9:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 180x110, 2799 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #10, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/scene-2.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:00:06.63, start: 0.000000, bitrate: 2751 kb/s
-  Stream #10:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 180x110, 2749 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #11, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/scene-3.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:00:06.50, start: 0.000000, bitrate: 3582 kb/s
-  Stream #11:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 180x110, 3580 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #12, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/scene-4.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:00:09.00, start: 0.000000, bitrate: 2223 kb/s
-  Stream #12:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 180x110, 2222 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #13, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/scene-5.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:00:02.88, start: 0.000000, bitrate: 26 kb/s
-  Stream #13:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 180x110, 23 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #14, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/continuation/mix.m4a':
-  Metadata:
-    major_brand     : M4A 
-    minor_version   : 512
-    compatible_brands: M4A isomiso2
-    encoder         : Lavf60.16.100
-  Duration: 00:00:53.63, start: 0.000000, bitrate: 193 kb/s
-  Stream #14:0[0x1](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
-    Metadata:
-      handler_name    : SoundHandler
-      vendor_id       : [0][0][0][0]
-Input #15, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/nature.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:01:08.63, start: 0.000000, bitrate: 9431 kb/s
-  Stream #15:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 650x800, 9430 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #16, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/opening-face.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:00:16.25, start: 0.000000, bitrate: 2735 kb/s
-  Stream #16:0[0x1]: Video: qtrle (rle  / 0x20656C72), rgb24(progressive), 234x180, 2734 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #17, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/breeze-0.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:01:08.63, start: 0.000000, bitrate: 26421 kb/s
-  Stream #17:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 290x180, 26420 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Input #18, mov,mp4,m4a,3gp,3g2,mj2, from '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/breeze-1.mov':
-  Metadata:
-    major_brand     : qt  
-    minor_version   : 512
-    compatible_brands: qt  
-    encoder         : Lavf60.16.100
-  Duration: 00:01:08.63, start: 0.000000, bitrate: 24141 kb/s
-  Stream #18:0[0x1]: Video: qtrle (rle  / 0x20656C72), argb(progressive), 210x220, 24140 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : FFMP
-      encoder         : Lavc60.31.102 qtrle
-Stream mapping:
-  Stream #0:0 (h264) -> trim:default
-  Stream #0:1 (aac) -> atrim:default
-  Stream #1:0 (png) -> format:default
-  Stream #2:0 (png) -> overlay
-  Stream #3:0 (png) -> overlay
-  Stream #4:0 (png) -> overlay
-  Stream #5:0 (png) -> overlay
-  Stream #6:0 (png) -> overlay
-  Stream #7:0 (png) -> overlay
-  Stream #8:0 (qtrle) -> overlay
-  Stream #9:0 (qtrle) -> overlay
-  Stream #10:0 (qtrle) -> overlay
-  Stream #11:0 (qtrle) -> overlay
-  Stream #12:0 (qtrle) -> overlay
-  Stream #13:0 (qtrle) -> overlay
-  Stream #14:0 (aac) -> atrim:default
-  Stream #15:0 (qtrle) -> overlay
-  Stream #16:0 (qtrle) -> overlay
-  Stream #17:0 (qtrle) -> overlay
-  Stream #18:0 (qtrle) -> overlay
-  subtitles:default -> Stream #0:0 (libx264)
-  concat:out:a0 -> Stream #0:1 (aac)
-[Parsed_subtitles_47 @ 0x5e85836d11c0] libass API version: 0x1701000
-[Parsed_subtitles_47 @ 0x5e85836d11c0] libass source: tarball: 0.17.1
-[Parsed_subtitles_47 @ 0x5e85836d11c0] Shaper: FriBidi 1.0.13 (SIMPLE) HarfBuzz-ng 8.3.0 (COMPLEX)
-[Parsed_subtitles_47 @ 0x5e85836d11c0] Loading font file '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/fonts/LICENSE'
-[Parsed_subtitles_47 @ 0x5e85836d11c0] Loading font file '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/fonts/DejaVuSans.ttf'
-[Parsed_subtitles_47 @ 0x5e85836d11c0] Loading font file '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/inputs/fonts/DejaVuSans-Bold.ttf'
-[Parsed_subtitles_47 @ 0x5e85836d11c0] Error opening memory font 'LICENSE'
-[Parsed_subtitles_47 @ 0x5e85836d11c0] Using font provider fontconfig
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2aaa00] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2bf900] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db200] [swscaler @ 0x5e858a3e8540] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db200] [swscaler @ 0x5e858a3fd440] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a5196c0] [swscaler @ 0x5e858a526a40] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a5196c0] [swscaler @ 0x5e858a53b940] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2aaa00] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2bf900] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2aaa00] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2bf900] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2aaa00] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a29da40] [swscaler @ 0x5e858a2bf900] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db1c0] [swscaler @ 0x5e858a3e8500] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db1c0] [swscaler @ 0x5e858a3fd400] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db1c0] [swscaler @ 0x5e858a3e8500] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db1c0] [swscaler @ 0x5e858a3fd400] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db1c0] [swscaler @ 0x5e858a3e8500] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a3db1c0] [swscaler @ 0x5e858a3fd400] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a519680] [swscaler @ 0x5e858a526a00] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a519680] [swscaler @ 0x5e858a53b900] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a519680] [swscaler @ 0x5e858a526a00] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a519680] [swscaler @ 0x5e858a53b900] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a519680] [swscaler @ 0x5e858a526a00] No accelerated colorspace conversion found from yuv420p to argb.
-[swscaler @ 0x5e858a519680] [swscaler @ 0x5e858a53b900] No accelerated colorspace conversion found from yuv420p to argb.
-[libx264 @ 0x5e8588914b80] using SAR=1/1
-[libx264 @ 0x5e8588914b80] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
-[libx264 @ 0x5e8588914b80] profile High, level 4.0, 4:2:0, 8-bit
-[libx264 @ 0x5e8588914b80] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=27 lookahead_threads=4 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=24 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
-Output #0, mp4, to '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/video.mp4':
-  Metadata:
-    major_brand     : isom
-    minor_version   : 512
-    compatible_brands: isomiso2avc1mp41
-    encoder         : Lavf60.16.100
-  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 24 fps, 12288 tbn
-    Metadata:
-      encoder         : Lavc60.31.102 libx264
-    Side data:
-      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
-  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s
-    Metadata:
-      encoder         : Lavc60.31.102 aac
-frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:00.59 bitrate=   0.6kbits/s speed=0.595x    frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:01.70 bitrate=   0.2kbits/s speed=1.13x    frame=    0 fps=0.0 q=0.0 size=       0kB time=00:00:02.83 bitrate=   0.1kbits/s speed=1.41x    frame=   26 fps= 10 q=23.0 size=    1024kB time=00:00:03.96 bitrate=2114.2kbits/s speed=1.58x    frame=   52 fps= 17 q=23.0 size=    1024kB time=00:00:05.01 bitrate=1673.3kbits/s speed=1.66x    [Parsed_subtitles_47 @ 0x5e85836d11c0] fontselect: (DejaVu Sans, 400, 0) -> DejaVuSans, 0, DejaVuSans
-frame=   77 fps= 22 q=23.0 size=    1280kB time=00:00:06.05 bitrate=1730.8kbits/s speed=1.72x    frame=  101 fps= 25 q=23.0 size=    1280kB time=00:00:07.04 bitrate=1489.5kbits/s speed=1.75x    frame=  125 fps= 28 q=23.0 size=    1536kB time=00:00:08.04 bitrate=1564.6kbits/s speed=1.77x    frame=  149 fps= 30 q=23.0 size=    1792kB time=00:00:09.04 bitrate=1623.0kbits/s speed=1.79x    frame=  176 fps= 32 q=23.0 size=    1792kB time=00:00:10.17 bitrate=1442.7kbits/s speed=1.83x    frame=  203 fps= 34 q=23.0 size=    2048kB time=00:00:11.34 bitrate=1478.3kbits/s speed=1.88x    frame=  229 fps= 35 q=23.0 size=    2304kB time=00:00:12.37 bitrate=1525.4kbits/s speed=1.89x    frame=  254 fps= 36 q=23.0 size=    3584kB time=00:00:13.41 bitrate=2188.0kbits/s speed= 1.9x    frame=  278 fps= 37 q=23.0 size=    3840kB time=00:00:14.46 bitrate=2174.9kbits/s speed=1.91x    frame=  302 fps= 37 q=23.0 size=    4096kB time=00:00:15.46 bitrate=2169.5kbits/s speed=1.92x    frame=  324 fps= 38 q=23.0 size=    4096kB time=00:00:16.36 bitrate=2050.7kbits/s speed=1.91x    frame=  337 fps= 37 q=23.0 size=    4096kB time=00:00:16.91 bitrate=1983.5kbits/s speed=1.86x    frame=  354 fps= 37 q=23.0 size=    4352kB time=00:00:17.62 bitrate=2023.2kbits/s speed=1.84x    frame=  372 fps= 37 q=23.0 size=    4352kB time=00:00:18.36 bitrate=1941.0kbits/s speed=1.82x    frame=  389 fps= 37 q=23.0 size=    4352kB time=00:00:19.09 bitrate=1867.2kbits/s speed= 1.8x    frame=  407 fps= 37 q=23.0 size=    4608kB time=00:00:19.81 bitrate=1904.7kbits/s speed=1.78x    frame=  423 fps= 36 q=23.0 size=    4608kB time=00:00:20.48 bitrate=1843.2kbits/s speed=1.76x    frame=  439 fps= 36 q=23.0 size=    4608kB time=00:00:21.16 bitrate=1783.8kbits/s speed=1.74x    frame=  456 fps= 36 q=23.0 size=    4608kB time=00:00:21.86 bitrate=1726.3kbits/s speed=1.73x    frame=  473 fps= 36 q=23.0 size=    4864kB time=00:00:22.59 bitrate=1763.7kbits/s speed=1.72x    frame=  489 fps= 36 q=23.0 size=    4864kB time=00:00:23.25 bitrate=1713.6kbits/s speed= 1.7x    frame=  506 fps= 36 q=23.0 size=    6144kB time=00:00:23.95 bitrate=2100.9kbits/s speed=1.69x    frame=  526 fps= 36 q=23.0 size=    6144kB time=00:00:24.76 bitrate=2032.1kbits/s speed=1.69x    frame=  543 fps= 36 q=23.0 size=    6144kB time=00:00:25.49 bitrate=1974.3kbits/s speed=1.68x    frame=  560 fps= 36 q=23.0 size=    6144kB time=00:00:26.19 bitrate=1921.3kbits/s speed=1.67x    frame=  578 fps= 36 q=23.0 size=    6144kB time=00:00:26.94 bitrate=1868.0kbits/s speed=1.67x    frame=  594 fps= 36 q=23.0 size=    6400kB time=00:00:27.62 bitrate=1897.8kbits/s speed=1.66x    frame=  612 fps= 36 q=23.0 size=    6400kB time=00:00:28.35 bitrate=1849.2kbits/s speed=1.65x    frame=  631 fps= 36 q=23.0 size=    6400kB time=00:00:29.18 bitrate=1796.5kbits/s speed=1.65x    frame=  649 fps= 36 q=23.0 size=    6400kB time=00:00:29.93 bitrate=1751.7kbits/s speed=1.64x    frame=  668 fps= 36 q=23.0 size=    6400kB time=00:00:30.69 bitrate=1707.9kbits/s speed=1.64x    frame=  687 fps= 36 q=23.0 size=    6656kB time=00:00:31.48 bitrate=1731.7kbits/s speed=1.64x    frame=  705 fps= 36 q=23.0 size=    6656kB time=00:00:32.23 bitrate=1691.5kbits/s speed=1.63x    frame=  723 fps= 36 q=23.0 size=    6656kB time=00:00:33.00 bitrate=1652.2kbits/s speed=1.63x    frame=  741 fps= 36 q=23.0 size=    6656kB time=00:00:33.72 bitrate=1616.6kbits/s speed=1.63x    frame=  758 fps= 36 q=23.0 size=    7936kB time=00:00:34.45 bitrate=1887.0kbits/s speed=1.62x    frame=  775 fps= 36 q=23.0 size=    7936kB time=00:00:35.17 bitrate=1848.1kbits/s speed=1.62x    frame=  792 fps= 36 q=23.0 size=    8192kB time=00:00:35.86 bitrate=1871.4kbits/s speed=1.61x    frame=  808 fps= 35 q=23.0 size=    8192kB time=00:00:36.54 bitrate=1836.4kbits/s speed=1.61x    frame=  825 fps= 35 q=23.0 size=    8192kB time=00:00:37.24 bitrate=1801.7kbits/s speed= 1.6x    frame=  842 fps= 35 q=23.0 size=    8192kB time=00:00:37.97 bitrate=1767.3kbits/s speed= 1.6x    frame=  861 fps= 35 q=23.0 size=    8448kB time=00:00:38.76 bitrate=1785.4kbits/s speed= 1.6x    frame=  879 fps= 35 q=23.0 size=    8448kB time=00:00:39.48 bitrate=1752.6kbits/s speed=1.59x    frame=  892 fps= 35 q=23.0 size=    8448kB time=00:00:40.04 bitrate=1728.3kbits/s speed=1.58x    frame=  909 fps= 35 q=23.0 size=    8448kB time=00:00:40.74 bitrate=1698.5kbits/s speed=1.58x    frame=  925 fps= 35 q=23.0 size=    8448kB time=00:00:41.42 bitrate=1670.5kbits/s speed=1.58x    frame=  942 fps= 35 q=23.0 size=    8704kB time=00:00:42.13 bitrate=1692.3kbits/s speed=1.57x    frame=  958 fps= 35 q=23.0 size=    8704kB time=00:00:42.79 bitrate=1666.2kbits/s speed=1.57x    frame=  974 fps= 35 q=20.0 size=    8960kB time=00:00:43.45 bitrate=1689.1kbits/s speed=1.56x    frame=  990 fps= 35 q=23.0 size=    8960kB time=00:00:44.13 bitrate=1663.0kbits/s speed=1.56x    frame= 1007 fps= 35 q=23.0 size=    9984kB time=00:00:44.84 bitrate=1823.9kbits/s speed=1.56x    frame= 1027 fps= 35 q=23.0 size=   10240kB time=00:00:45.67 bitrate=1836.6kbits/s speed=1.56x    frame= 1042 fps= 35 q=23.0 size=   10240kB time=00:00:46.27 bitrate=1812.9kbits/s speed=1.55x    frame= 1057 fps= 35 q=23.0 size=   10240kB time=00:00:46.93 bitrate=1787.4kbits/s speed=1.55x    frame= 1075 fps= 35 q=23.0 size=   10240kB time=00:00:47.65 bitrate=1760.2kbits/s speed=1.55x    frame= 1092 fps= 35 q=23.0 size=   10240kB time=00:00:48.38 bitrate=1733.8kbits/s speed=1.54x    frame= 1109 fps= 35 q=23.0 size=   10496kB time=00:00:49.08 bitrate=1751.6kbits/s speed=1.54x    frame= 1127 fps= 35 q=23.0 size=   10752kB time=00:00:49.81 bitrate=1768.2kbits/s speed=1.54x    frame= 1144 fps= 35 q=23.0 size=   10752kB time=00:00:50.53 bitrate=1742.8kbits/s speed=1.54x    frame= 1163 fps= 35 q=23.0 size=   10752kB time=00:00:51.34 bitrate=1715.3kbits/s speed=1.54x    frame= 1179 fps= 35 q=23.0 size=   11008kB time=00:00:52.01 bitrate=1733.8kbits/s speed=1.54x    frame= 1193 fps= 35 q=23.0 size=   11008kB time=00:00:52.56 bitrate=1715.5kbits/s speed=1.53x    frame= 1209 fps= 35 q=23.0 size=   11008kB time=00:00:53.24 bitrate=1693.5kbits/s speed=1.53x    frame= 1226 fps= 35 q=23.0 size=   11008kB time=00:00:53.97 bitrate=1670.8kbits/s speed=1.53x    frame= 1243 fps= 35 q=23.0 size=   11008kB time=00:00:54.67 bitrate=1649.3kbits/s speed=1.52x    frame= 1260 fps= 35 q=23.0 size=   12544kB time=00:00:55.36 bitrate=1856.2kbits/s speed=1.52x    frame= 1276 fps= 35 q=23.0 size=   12544kB time=00:00:56.04 bitrate=1833.6kbits/s speed=1.52x    frame= 1292 fps= 35 q=23.0 size=   12800kB time=00:00:56.70 bitrate=1849.2kbits/s speed=1.52x    frame= 1309 fps= 35 q=23.0 size=   12800kB time=00:00:57.42 bitrate=1825.9kbits/s speed=1.52x    frame= 1322 fps= 34 q=23.0 size=   12800kB time=00:00:57.94 bitrate=1809.7kbits/s speed=1.51x    frame= 1337 fps= 34 q=23.0 size=   12800kB time=00:00:58.56 bitrate=1790.6kbits/s speed= 1.5x    frame= 1354 fps= 34 q=23.0 size=   12800kB time=00:00:59.30 bitrate=1768.1kbits/s speed= 1.5x    frame= 1372 fps= 34 q=23.0 size=   13056kB time=00:01:00.05 bitrate=1781.0kbits/s speed= 1.5x    frame= 1391 fps= 34 q=23.0 size=   13056kB time=00:01:00.82 bitrate=1758.5kbits/s speed= 1.5x    frame= 1408 fps= 34 q=23.0 size=   13312kB time=00:01:01.52 bitrate=1772.5kbits/s speed= 1.5x    frame= 1425 fps= 34 q=23.0 size=   13312kB time=00:01:02.22 bitrate=1752.4kbits/s speed= 1.5x    frame= 1441 fps= 34 q=23.0 size=   13312kB time=00:01:02.93 bitrate=1732.8kbits/s speed= 1.5x    frame= 1458 fps= 34 q=23.0 size=   13568kB time=00:01:03.61 bitrate=1747.2kbits/s speed= 1.5x    frame= 1474 fps= 34 q=23.0 size=   13568kB time=00:01:04.27 bitrate=1729.2kbits/s speed=1.49x    frame= 1490 fps= 34 q=23.0 size=   13568kB time=00:01:04.93 bitrate=1711.6kbits/s speed=1.49x    frame= 1507 fps= 34 q=23.0 size=   14848kB time=00:01:05.66 bitrate=1852.4kbits/s speed=1.49x    frame= 1520 fps= 34 q=23.0 size=   14848kB time=00:01:06.21 bitrate=1836.9kbits/s speed=1.49x    frame= 1537 fps= 34 q=23.0 size=   14848kB time=00:01:06.92 bitrate=1817.5kbits/s speed=1.49x    frame= 1556 fps= 34 q=23.0 size=   14848kB time=00:01:07.71 bitrate=1796.4kbits/s speed=1.49x    frame= 1575 fps= 34 q=23.0 size=   15104kB time=00:01:08.48 bitrate=1806.8kbits/s speed=1.49x    [mp4 @ 0x5e8588913b00] Starting second pass: moving the moov atom to the beginning of the file
-[out#0/mp4 @ 0x5e8588913a00] video:14158kB audio:1614kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.299409%
-frame= 1647 fps= 35 q=-1.0 Lsize=   15820kB time=00:01:08.58 bitrate=1889.5kbits/s speed=1.47x    
-[libx264 @ 0x5e8588914b80] frame I:7     Avg QP:13.12  size:1172339
-[libx264 @ 0x5e8588914b80] frame P:495   Avg QP:16.63  size: 11501
-[libx264 @ 0x5e8588914b80] frame B:1145  Avg QP:25.68  size:   522
-[libx264 @ 0x5e8588914b80] consecutive B-frames:  6.2%  2.7%  2.0% 89.1%
-[libx264 @ 0x5e8588914b80] mb I  I16..4:  1.1% 37.5% 61.4%
-[libx264 @ 0x5e8588914b80] mb P  I16..4:  0.0%  0.1%  0.1%  P16..4:  5.0%  0.7%  1.0%  0.0%  0.0%    skip:93.1%
-[libx264 @ 0x5e8588914b80] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8:  1.7%  0.1%  0.1%  direct: 0.1%  skip:98.1%  L0:14.4% L1:81.9% BI: 3.8%
-[libx264 @ 0x5e8588914b80] 8x8 transform intra:36.8% inter:48.5%
-[libx264 @ 0x5e8588914b80] coded y,uvDC,uvAC intra: 98.1% 97.7% 97.0% inter: 1.3% 1.1% 0.7%
-[libx264 @ 0x5e8588914b80] i16 v,h,dc,p: 45%  7% 21% 28%
-[libx264 @ 0x5e8588914b80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 13% 11%  9% 11%  8% 11% 11% 15%
-[libx264 @ 0x5e8588914b80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 14%  9%  9% 11%  9% 11%  9% 13%
-[libx264 @ 0x5e8588914b80] i8c dc,h,v,p: 50% 18% 16% 17%
-[libx264 @ 0x5e8588914b80] Weighted P-Frames: Y:0.2% UV:0.0%
-[libx264 @ 0x5e8588914b80] ref P L0: 80.0% 10.0%  7.0%  3.0%  0.0%
-[libx264 @ 0x5e8588914b80] ref B L0: 89.2%  7.9%  2.9%
-[libx264 @ 0x5e8588914b80] ref B L1: 91.8%  8.2%
-[libx264 @ 0x5e8588914b80] kb/s:1690.04
-[aac @ 0x5e8588916740] Qavg: 1031.629

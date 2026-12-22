@@ -1,57 +1,36 @@
-# Photosynthesis brothers: retained V9 asset bundle
+# Forest story: image and visual-effects reference pack
 
-This folder is a copy of the complete V9 project and its source references.
-The originals in `animated-videos-from-images` have not been moved or deleted.
+Give this folder to Copilot as reference when requesting new matching images.
+It contains **images and Markdown only**, not an executable video project.
+The working video project remains in `animated-videos-from-images/forest-story-project/`.
 
-## Contents
+## Read these first
 
-- `inputs/`: approved opening video, dialogue WAVs and audio mix, timing,
-  original inset artwork, cached Rhubarb cues, fonts and font license.
-- `opening-project/`: editable opening config, images, walking and response
-  layers, and audio.
-- `script/create_complete_forest_story.py`: all current composition and effect
-  logic, including tree eyes/face, lip-sync, head reactions, water, birds,
-  breeze, names, subtitles, encoding and GPU reporting.
-- `source-references/`: all top-level image files and Markdown references
-  copied from the containing source-image folder.
-- `reference/v9/`: final video, subtitles, prepared scene images, mouth cues,
-  logs, render manifest and GPU measurements.
-- `src/`, `render.py`, `pyproject.toml`: renderer sources for rebuilding the
-  original opening; these do not replace the standalone complete-story script.
-- `photosynthesis-brother-video-details.md`: detailed V9 production record.
-- `bundle-inventory.json`: checksums and sizes of copied files.
+1. [Generation brief](copilot-image-generation-reference.md): reusable prompt,
+   character identities, composition locks and permitted variations.
+2. [Effects reference](visual-effects-reference.md): visual intent for face,
+   gaze, mouth, head poses, insets, water, birds and breeze.
+3. [Complete V9 record](photosynthesis-brother-video-details.md): historical
+   production settings and dialogue. Its old project paths are provenance,
+   not files expected in this reference-only pack.
 
-Regenerable large intermediate mouth/nature/breeze MOV caches are omitted.
-Their generation logic and all inputs are included. Old versions are omitted.
+## Images
 
-## Render a new copy
+| Folder | Use |
+|---|---|
+| `images/originals/` | Supplied images and their original Markdown references |
+| `images/opening-artwork/` | Prepared forest/background/face and opening artwork |
+| `images/character-layers/` | Transparent character poses, walking cutouts and response frames |
+| `images/approved-v9/` | Exact approved final scene compositions; strongest continuity reference |
 
-From this folder, with Python, Pillow 11.3.0, FFmpeg with libass, and FFprobe:
+Use `images/approved-v9/scene-0.png` for the established composition, face,
+gaze, character appearance and names. Scenes 1, 2 and 3 show leaves, trunk and
+roots respectively; scene 4 shows all insets; scene 5 has no insets.
 
-```bash
-python3 script/create_complete_forest_story.py --output renders/v9-reproduction
-```
+These are references, not a guarantee of matching output from a generative
+model. Prefer editing the approved base with masks over regenerating the
+entire scene. Keep original files unchanged and save new variants separately.
 
-The output directory must not already exist. Cached alignment avoids requiring
-Rhubarb or downloading models. Voices are synthetic; the effects are stylized
-2D animation, not neural talking-face generation.
-
-To rebuild only the original opening from the preserved layers, install the
-Blender renderer's runtime dependencies and run:
-
-```bash
-python3 render.py render opening-project/story.json --output-root renders/opening
-```
-
-The copied `README.txt` and detailed production document preserve the source
-project's historical paths and commands. Here, use the commands above:
-`src/` is inside this bundle, and the retained delivered video is at
-`reference/v9/video.mp4`, not under `renders/`.
-
-Absolute paths in the copied render metadata are historical provenance.
-Operational inputs resolve relative to this bundle. The original
-`package-manifest.json` checks the source package; `bundle-inventory.json`
-inventories this expanded transferred bundle.
-
-Future `renders/` and Python caches are ignored. The retained V9 reference
-video and assets are included in Git.
+Code, audio, video, fonts, timing JSON, logs and project metadata were removed
+from this copy using the system Recycle Bin. Their originals remain in the
+working video repository. Earlier committed copies also remain in Git history.
