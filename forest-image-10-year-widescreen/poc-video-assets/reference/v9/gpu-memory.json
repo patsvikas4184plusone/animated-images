@@ -1,0 +1,581 @@
+{
+  "notice": "Device-wide samples include other processes and baseline, not just this render.",
+  "samples": [
+    {
+      "time_unix": 1797980309.0289357,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980310.0502498,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980311.0719087,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980312.3256834,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980313.449182,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980314.4701734,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980315.493349,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980316.514225,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980317.535521,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980318.5566618,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980319.5774329,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980320.5993667,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980321.621035,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980322.64266,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980323.6639867,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980324.6860898,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980325.7078009,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980326.729041,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980327.7514572,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980328.7729716,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980329.7948816,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980330.817109,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980331.8389373,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980332.860295,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980333.8825881,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980334.9040709,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980335.9252071,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980336.9449735,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980337.966221,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980338.9866903,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980340.0083032,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980341.0292044,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980342.0512192,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980343.0723066,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980344.093574,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980345.115225,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980346.1362174,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980347.1575325,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980348.1794512,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980349.2015276,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980350.2223375,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980351.2427034,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980352.2640696,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980353.2853053,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980354.3066661,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980355.3277802,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980356.349664,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980357.3719947,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980358.3933878,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980359.4151797,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980360.4381473,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980361.459787,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980362.4806035,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980363.5016892,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980364.5235522,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980365.5460248,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980366.5681372,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980367.5896668,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980368.610993,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980369.6321464,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980370.653703,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980371.6752903,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980372.697027,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980373.7188625,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980374.7402122,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980375.7616553,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980376.7830086,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980377.804134,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980378.824964,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980379.84697,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980380.8680909,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980381.889183,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980382.9106054,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980383.932185,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980384.9538093,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980385.9756508,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980386.996907,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980388.0179899,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980389.0392482,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980390.0606916,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980391.0817714,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    },
+    {
+      "time_unix": 1797980392.1039712,
+      "index": 0,
+      "name": "NVIDIA A10-12Q",
+      "used_mib": 259,
+      "total_mib": 12288
+    }
+  ],
+  "errors": [],
+  "peak_used_mib": 259
+}

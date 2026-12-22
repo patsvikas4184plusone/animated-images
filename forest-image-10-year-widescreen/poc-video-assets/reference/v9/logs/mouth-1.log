@@ -1,0 +1,13 @@
+Input #0, rawvideo, from 'pipe:0':
+  Duration: N/A, start: 0.000000, bitrate: 15206 kb/s
+  Stream #0:0: Video: rawvideo (RGBA / 0x41424752), rgba, 180x110, 15206 kb/s, 24 tbr, 24 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (rawvideo (native) -> qtrle (native))
+Output #0, mov, to '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/scene-1.mov':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: qtrle (rle  / 0x20656C72), argb(pc, gbr/unknown/unknown, progressive), 180x110, q=2-31, 200 kb/s, 24 fps, 12288 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 qtrle
+frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [out#0/mov @ 0x57238a953200] video:2477kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.060311%
+frame=  174 fps=0.0 q=-0.0 Lsize=    2479kB time=00:00:07.20 bitrate=2817.1kbits/s speed= 222x    

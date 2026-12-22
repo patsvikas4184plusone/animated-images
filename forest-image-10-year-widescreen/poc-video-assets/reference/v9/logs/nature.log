@@ -1,0 +1,13 @@
+Input #0, rawvideo, from 'pipe:0':
+  Duration: N/A, start: 0.000000, bitrate: 399360 kb/s
+  Stream #0:0: Video: rawvideo (RGBA / 0x41424752), rgba, 650x800, 399360 kb/s, 24 tbr, 24 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (rawvideo (native) -> qtrle (native))
+Output #0, mov, to '/home/azureuser/code/poc/animated-videos-from-images/forest-story-project/renders/forest-brothers-lowered-eyes-v9/mouth/nature.mov':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: qtrle (rle  / 0x20656C72), argb(pc, gbr/unknown/unknown, progressive), 650x800, q=2-31, 200 kb/s, 24 fps, 12288 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 qtrle
+frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    frame=  125 fps=0.0 q=-0.0 size=    5888kB time=00:00:05.20 bitrate=9261.1kbits/s speed=10.4x    frame=  251 fps=250 q=-0.0 size=   11776kB time=00:00:10.45 bitrate=9224.2kbits/s speed=10.4x    frame=  378 fps=251 q=-0.0 size=   17920kB time=00:00:15.75 bitrate=9320.7kbits/s speed=10.4x    frame=  504 fps=251 q=-0.0 size=   24064kB time=00:00:21.00 bitrate=9387.3kbits/s speed=10.4x    frame=  631 fps=251 q=-0.0 size=   30208kB time=00:00:26.29 bitrate=9412.3kbits/s speed=10.5x    frame=  758 fps=252 q=-0.0 size=   36352kB time=00:00:31.58 bitrate=9428.9kbits/s speed=10.5x    frame=  883 fps=251 q=-0.0 size=   42240kB time=00:00:36.79 bitrate=9405.1kbits/s speed=10.5x    frame= 1009 fps=251 q=-0.0 size=   48384kB time=00:00:42.04 bitrate=9427.8kbits/s speed=10.5x    frame= 1137 fps=252 q=-0.0 size=   54528kB time=00:00:47.37 bitrate=9428.9kbits/s speed=10.5x    frame= 1268 fps=252 q=-0.0 size=   60672kB time=00:00:52.83 bitrate=9407.4kbits/s speed=10.5x    frame= 1398 fps=253 q=-0.0 size=   66816kB time=00:00:58.25 bitrate=9396.7kbits/s speed=10.5x    frame= 1524 fps=253 q=-0.0 size=   72960kB time=00:01:03.50 bitrate=9412.4kbits/s speed=10.5x    [out#0/mov @ 0x6455fbdf8c00] video:78999kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.010426%
+frame= 1647 fps=253 q=-0.0 Lsize=   79007kB time=00:01:08.58 bitrate=9437.1kbits/s speed=10.5x    
