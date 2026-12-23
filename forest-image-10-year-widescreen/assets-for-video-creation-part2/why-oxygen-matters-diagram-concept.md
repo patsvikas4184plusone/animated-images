@@ -22,9 +22,9 @@ It uses the forest setting and characters established in the
 ## Scene and composition
 
 The smiling tree gestures from the left. The brothers stand together near the
-center: Viaan, the older brother in blue with a backpack, is on the left;
-Yuvaan, the younger brother in orange, is on the right. A deer, rabbit, and
-small blue bird join them. Mountains and a waterfall form the background.
+center: Yuvaan, the younger brother in orange, is on the left; Viaan, the older
+brother in blue with a backpack, is on the right. A deer, rabbit, and small blue
+bird join them. Mountains and a waterfall form the background.
 
 The heading **WHY OXYGEN MATTERS** spans the top. Blue **O₂** symbols and
 arrows surround the characters. Two circular insets at the lower corners
