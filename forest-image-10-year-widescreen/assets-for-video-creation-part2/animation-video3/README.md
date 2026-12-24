@@ -16,6 +16,10 @@ animated layers; movement is applied in the rendered previews.
   `leaf-cutout.png` was used in the earlier focused-inset draft.
 - `insets/`: thin-framed crops of the original leaf-kitchen, water-from-roots,
   and gift-to-the-air artwork used in the illustrated-insets draft.
+  `inset-kitchen-focused.png` removes the forest background, and
+  `inset-kitchen-animated.gif` animates that transparent image.
+  `inset-water-animated.gif` and `inset-oxygen-animated.gif` animate the
+  original framed illustrations. All three GIFs loop every four seconds.
 - `silent-preview.mp4`: original 45-second visual draft without audio.
 - `visual-only.mp4`: updated 40.5-second animation without audio, with a closer
   inset and head reactions.
