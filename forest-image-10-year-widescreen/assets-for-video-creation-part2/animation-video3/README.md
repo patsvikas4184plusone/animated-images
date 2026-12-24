@@ -12,13 +12,19 @@ animated layers; movement is applied in the rendered previews.
   bubble, and sparkles.
 - `overlays/`: transparent crops of the sheet and `base-frame.png`, the
   existing forest video frame used as the preview background. The crops are
-  approximate and may include neighboring glow near their edges.
+  approximate and may include neighboring glow near their edges. The isolated
+  `leaf-cutout.png` was used in the earlier focused-inset draft.
+- `insets/`: thin-framed crops of the original leaf-kitchen, water-from-roots,
+  and gift-to-the-air artwork used in the illustrated-insets draft.
 - `silent-preview.mp4`: original 45-second visual draft without audio.
 - `visual-only.mp4`: updated 40.5-second animation without audio, with a closer
   inset and head reactions.
 - `voiced-preview.mp4`: the updated animation with synthetic eSpeak NG voices.
   The tree's mouth responds to volume rather than phonemes, the boys' mouths
   are not articulated, and the synthetic voices differ from earlier videos.
+- `silent-focused-inset.mp4`: the isolated-leaf draft without audio.
+- `silent-illustrated-insets.mp4`: the latest silent draft, using the three
+  original teaching illustrations with the established forest scene.
 
 The full editable preview, renderer, audio clips, and timing data are in
 [`animated-videos-from-images/forest-story-project/animation-video3`](https://github.com/patsvikas4184plusone/animated-videos-from-images/tree/main/forest-story-project/animation-video3).
