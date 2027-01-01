@@ -2,8 +2,8 @@
 
 Image: [birds-view-forest-image-10-year.png](birds-view-forest-image-10-year.png)
 
-A painterly bird's-eye establishing shot of the forest canopy, with a visible winding woodland pathway leading from the edge of the woods to the big tree. Tiny glowing fireflies suggest movement along the route, and the two boys stand near the destination.
+A painterly, portrait-oriented bird's-eye view of a sunlit woodland trail. The winding path leads past tiny glowing fireflies to the two boys standing before a large tree. A stream and small waterfalls run along the right side.
 
-Generated using [the boys walking](first_image_of_boys_walking.png) and [the boys looking up at the tree](forest-image1-tree1-brothers1-look-up-continuity.png) as visual references.
+The boys' outfits follow [the tree scene](forest-image1-tree1-brothers1-stopped-looking-at-tree.png): the older boy wears blue and carries a dark backpack, while the younger boy wears yellow.
 
 For a quick animated transition, move a couple of tiny fireflies along the pathway toward the big tree, then cut to the boys standing in front of it. The PNG is a still image; firefly movement and the cut are animation directions.
