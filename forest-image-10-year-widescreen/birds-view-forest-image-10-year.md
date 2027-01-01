@@ -2,7 +2,7 @@
 
 Image: [birds-view-forest-image-10-year.png](birds-view-forest-image-10-year.png)
 
-A painterly, widescreen bird's-eye view of a sunlit woodland trail. The winding path leads to two boys standing before a large tree with sprawling roots. A stream and small waterfalls run along the right side.
+A painterly, widescreen bird's-eye view of a sunlit woodland trail. Glowing fireflies hover near the winding path and the roots of a large tree, where two boys stand together. A stream and small waterfalls run along the right side.
 
 The PNG is 1672 x 940 pixels and composed for a 16:9 widescreen frame.
 
